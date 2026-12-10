@@ -1,5 +1,5 @@
-Task 1: Pending
-Task 2: Pending
-Task 3: Pending
-Task 4: Pending
-Task 5: Pending
+Task 1: Team Management
+Task 2: Project documentation
+Task 3: Task management
+Task 4: Technical decisions
+Task 5: Review and integration
