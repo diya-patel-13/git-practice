@@ -1,0 +1,5 @@
+Project Name: Git Practice
+
+Status: Not Started
+
+Technology: None
