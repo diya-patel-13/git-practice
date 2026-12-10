@@ -1,4 +1,4 @@
-Updated project.txt 
+Updated project.txt file new
 Project Name: Git Practice
 
 Status: completed
