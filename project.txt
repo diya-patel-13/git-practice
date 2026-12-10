@@ -2,5 +2,7 @@ Updated project.txt file
 Project Name: Git Practice
 
 Status: under development 
+hello
+Status: In Progress
 
 Technology: None
