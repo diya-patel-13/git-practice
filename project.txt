@@ -1,6 +1,6 @@
 Updated project.txt file
 Project Name: Git Practice
 
-Status: Not Started
+Status: under development 
 
 Technology: None
