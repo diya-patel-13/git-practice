@@ -3,6 +3,6 @@ Project Name: Git Practice
 
 Status: under development 
 hello
-Status: In Progress
+Status: under Progress
 
 Technology: None
