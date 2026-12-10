@@ -1,7 +1,7 @@
 Updated project.txt file
 Project Name: Git Practice
 
-Status: under development 
+Status: dev 
 hello
 Status: under Progress
 
