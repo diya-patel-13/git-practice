@@ -1,3 +1,4 @@
+Updated project.txt file
 Project Name: Git Practice
 
 Status: Not Started
