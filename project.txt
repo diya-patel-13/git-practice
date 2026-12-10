@@ -1,6 +1,6 @@
 Updated project.txt file new
 Project Name: Git Practice
-
+new change 1
 Status: completed
 hello
 Status: under Progress
